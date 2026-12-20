@@ -1,4 +1,5 @@
 ---
+layout: default
 title: LingoTrail Privacy Policy
 permalink: /privacy
 ---

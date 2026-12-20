@@ -1,4 +1,5 @@
 ---
+layout: default
 title: LingoTrail Terms of Use
 permalink: /terms
 ---
