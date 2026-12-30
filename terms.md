@@ -6,7 +6,7 @@ permalink: /terms
 
 # LingoTrail Terms of Use
 
-*Last updated: 20 December 2026*
+*Last updated: 30 December 2026*
 
 By using LingoTrail you agree to these terms and to Apple's standard [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
@@ -16,7 +16,7 @@ LingoTrail looks up words with AI (Google Gemini), writes example sentences, and
 
 ## Your account
 
-Keep your Apple or Google account secure. You're responsible for what you save. Don't use LingoTrail to store anything unlawful or to abuse the service, for example by automated look-ups.
+Keep your Apple or Google account, or your LingoTrail password, secure. You're responsible for what you save. Don't use LingoTrail to store anything unlawful or to abuse the service, for example by automated look-ups.
 
 ## Free and Pro
 
